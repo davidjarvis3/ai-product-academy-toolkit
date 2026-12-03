@@ -1,5 +1,3 @@
-# AI Product Academy Toolkit — David Jarvis
-
 # AI Product Academy Toolkit — Dr. Marily Nika
 
 **Free AI product management frameworks, installable agent skills, hands-on masterclasses, and a growing Agent Lab for product managers and builders.**
